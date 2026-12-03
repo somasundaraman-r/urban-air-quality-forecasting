@@ -49,10 +49,12 @@ def create_features():
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUTPUT_PATH, index=False)
 
+    feature_count = df.drop(columns=["period_start", "target"]).shape[1]
+
     print("FEATURE ENGINEERING COMPLETED")
     print("-" * 40)
     print("Dataset shape:", df.shape)
-    print("Features:", len(df.columns) - 3)
+    print("Features:", feature_count)
     print(
         "First prediction date:",
         df["period_start"].iloc[0] + pd.Timedelta(days=1),

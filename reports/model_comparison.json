@@ -1,0 +1,17 @@
+{
+    "Naive Baseline": {
+        "mae": 11.6316,
+        "rmse": 16.6531,
+        "r2": 0.2379
+    },
+    "Random Forest": {
+        "mae": 14.3085,
+        "rmse": 19.5941,
+        "r2": -0.0551
+    },
+    "Gradient Boosting": {
+        "mae": 15.4924,
+        "rmse": 20.7469,
+        "r2": -0.1829
+    }
+}
